@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>लोकवेध हिंगोली | जनतेचा आवाज</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4f6;color:#222;font-family:Arial,"Noto Sans Devanagari",sans-serif}
+header{background:#b90016;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:30px;font-weight:900}.tag{font-size:14px;margin-top:4px}.badge{background:#fff;color:#b90016;padding:7px 12px;border-radius:4px;font-weight:bold}
+nav{background:#171717;color:white;padding:12px 5%;display:flex;gap:20px;overflow:auto;white-space:nowrap}nav a{color:white;text-decoration:none;font-weight:bold}
+.ticker{background:#ffcc00;padding:10px 5%;font-weight:bold}.ticker span{background:#b90016;color:white;padding:4px 8px;margin-right:8px}
+main{max-width:1150px;margin:22px auto;padding:0 14px}.hero{display:grid;grid-template-columns:2fr 1fr;gap:18px}
+.feature{background:#222;color:white;min-height:300px;padding:25px;border-radius:8px;display:flex;flex-direction:column;justify-content:end;background:linear-gradient(0deg,#111 0%,#444 65%,#777 100%)}
+.feature h1{font-size:28px}.feature p{color:#ddd}.label{background:#b90016;color:white;padding:5px 9px;width:max-content;font-weight:bold;border-radius:3px}
+.side{display:grid;gap:12px}.sidecard{background:white;border-radius:8px;padding:18px;border-left:5px solid #b90016}
+h2{border-left:5px solid #b90016;padding-left:10px;margin-top:28px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:white;border-radius:8px;overflow:hidden;box-shadow:0 2px 7px #0001}.thumb{height:135px;background:linear-gradient(135deg,#d9d9d9,#aaa);display:flex;align-items:center;justify-content:center;color:#555;font-weight:bold}.cardbody{padding:15px}.card h3{margin:7px 0}.meta{color:#777;font-size:13px}
+form{background:white;padding:18px;border-radius:8px;display:grid;gap:10px}input,textarea{width:100%;padding:12px;border:1px solid #ccc;border-radius:5px;font:inherit}button{background:#b90016;color:white;border:0;padding:12px;border-radius:5px;font-weight:bold;font:inherit;cursor:pointer}
+footer{background:#171717;color:white;padding:25px 5%;margin-top:30px;text-align:center}
+@media(max-width:750px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr}.logo{font-size:25px}.feature{min-height:240px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+</style></head>
+<body>
+<header><div><div class="logo">🔴 लोकवेध हिंगोली</div><div class="tag">जनतेचा आवाज • वास्तवाचा वेध</div></div><div class="badge">मराठी डिजिटल न्यूज</div></header>
+<nav><a href="#home">मुख्यपृष्ठ</a><a href="#hingoli">हिंगोली</a><a href="#politics">राजकारण</a><a href="#agriculture">शेती</a><a href="#public">जनतेच्या समस्या</a><a href="#videos">व्हिडिओ</a><a href="#submit">बातमी पाठवा</a></nav>
+<div class="ticker"><span>BREAKING</span> लोकवेध हिंगोली — आपल्या जिल्ह्यातील बातम्या, आपल्या भाषेत!</div>
+<main id="home">
+<section class="hero"><div class="feature"><div class="label">मुख्य बातमी</div><h1>हिंगोलीच्या प्रत्येक घडामोडीवर लोकवेधचा नजर</h1><p>स्थानिक प्रश्न, जनतेचा आवाज आणि जिल्ह्यातील ताज्या घडामोडींसाठी आपले व्यासपीठ.</p></div>
+<div class="side"><div class="sidecard"><div class="label">जिल्हा अपडेट</div><h3>हिंगोली जिल्ह्यातील ताज्या बातम्या येथे वाचा</h3><p>बातम्यांचे अपडेट लवकरच.</p></div><div class="sidecard"><div class="label">वाचकांसाठी</div><h3>आपली बातमी, फोटो किंवा व्हिडिओ पाठवा</h3><p>जनतेच्या प्रश्नांना व्यासपीठ देण्याचा प्रयत्न.</p></div></div></section>
+<h2 id="hingoli">📍 हिंगोली जिल्हा</h2><section class="grid">
+<article class="card"><div class="thumb">बातमी फोटो</div><div class="cardbody"><div class="meta">हिंगोली • स्थानिक</div><h3>जिल्ह्यातील बातम्या आणि घडामोडी</h3><p>येथे बातमीचा मजकूर व फोटो अपडेट करता येईल.</p></div></article>
+<article class="card" id="politics"><div class="thumb">बातमी फोटो</div><div class="cardbody"><div class="meta">राजकारण</div><h3>राजकीय घडामोडी</h3><p>स्थानिक राजकारण आणि सार्वजनिक निर्णयांचे अपडेट.</p></div></article>
+<article class="card" id="agriculture"><div class="thumb">बातमी फोटो</div><div class="cardbody"><div class="meta">शेती • शेतकरी</div><h3>शेतकऱ्यांच्या प्रश्नांना आवाज</h3><p>शेती, बाजारभाव, योजना आणि शेतकरी बातम्या.</p></div></article>
+<article class="card" id="public"><div class="thumb">बातमी फोटो</div><div class="cardbody"><div class="meta">जनतेच्या समस्या</div><h3>आपल्या गावातील समस्या</h3><p>पाणी, रस्ते, वीज आणि इतर स्थानिक प्रश्न.</p></div></article>
+<article class="card" id="videos"><div class="thumb">व्हिडिओ</div><div class="cardbody"><div class="meta">व्हिडिओ बातम्या</div><h3>लोकवेध व्हिडिओ</h3><p>व्हिडिओ रिपोर्ट आणि मुलाखतींसाठी विभाग.</p></div></article>
+<article class="card"><div class="thumb">फोटो गॅलरी</div><div class="cardbody"><div class="meta">फोटो</div><h3>घडामोडींचे छायाचित्र</h3><p>जिल्ह्यातील कार्यक्रम आणि घटनांचे फोटो.</p></div></article>
+</section>
+<h2 id="submit">📝 लोकवेध हिंगोलीला बातमी पाठवा</h2>
+<form onsubmit="event.preventDefault();alert('हा नमुना फॉर्म आहे. प्रत्यक्ष बातमी पाठवण्यासाठी फॉर्मला ईमेल/सर्व्हरशी जोडणे आवश्यक आहे.');">
+<input placeholder="आपले नाव" required><input placeholder="मोबाईल नंबर"><input placeholder="बातमीचे शीर्षक" required><textarea rows="5" placeholder="बातमीचा तपशील लिहा..." required></textarea><input type="file" accept="image/*,video/*"><button type="submit">बातमी पाठवा</button></form>
+</main><footer><strong>लोकवेध हिंगोली</strong><p>जनतेचा आवाज • वास्तवाचा वेध</p><p>© 2026 लोकवेध हिंगोली | सर्व हक्क राखीव</p></footer>
+</body></html>
